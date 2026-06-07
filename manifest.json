@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "name": "takaichi-sanae",
+  "character": "高市早苗",
+  "work": "日本自由民主党 / 日本政治公开人物",
+  "aliases": [],
+  "generated_at": "2026-06-08",
+  "research_started_at": "2026-06-08",
+  "research_completed_at": "2026-06-08",
+  "latest_source_checked_at": "2026-06-08",
+  "covered_until": {
+    "date": "2026-06-08",
+    "description": "截至该日期可检索到的公开资料和用户提供材料"
+  },
+  "covered_media": [
+    "首相官邸日文履历与第2次高市内阁名簿",
+    "首相官邸英文声明、记者会、政策演说、外交演说",
+    "自民党英文干部资料与总裁任期记录",
+    "Associated Press 2025 年选举与人物报道",
+    "Encyclopaedia Britannica 人物条目",
+    "CSP 本地 discovery 失败记录",
+    "无法抓取的个人官方网站全文",
+    "电视节目、完整国会质询逐字稿、记者团非正式问答",
+    "日文报纸深度访谈、书籍、自传、付费数据库",
+    "2026-06-08 之后的政策变化、内阁改组、选举结果、外交事件",
+    "最高权重：首相官邸、自民党官方页面。",
+    "高权重：AP、Britannica 等可追溯二级来源。",
+    "排除：知乎、微信公众号、百度百科；本次未使用。"
+  ],
+  "not_covered": [
+    "2026-06-08 后发布的新剧情、新活动、新访谈、新设定修订"
+  ],
+  "source_count": 11,
+  "source_tiers": {
+    "highest": 8,
+    "high": 3
+  },
+  "quality_score": null,
+  "honesty_boundary": "",
+  "csp_version": "csp-adapted-real-person-2026-06-08"
+}
