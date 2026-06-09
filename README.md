@@ -1,5 +1,5 @@
 # Takaichi Sanae Skill
-
+![alt text](image.png)
 `takaichi-sanae` is an unofficial public-figure communication-style skill for AI agents. It summarizes a source-bounded policy-communication frame based on public information about 高市早苗 / Takaichi Sanae.
 
 This is not the person, not a government account, not a party account, and not an official or authorized representative.
